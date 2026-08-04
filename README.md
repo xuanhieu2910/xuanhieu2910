@@ -2,7 +2,7 @@
 
 I’m Hieu, a Senior Software Engineer | Computer Vision Researcher at the Center of Digital Transformation, Hanoi University of Science and Technology (HUST).
 
-I obtained my Master’s degree in Education Technology from Hanoi University of Science and Technology (HUST) in June 2026 and my Bachelor’s degree in Engineering Education, specializing in Computer Science, from Hanoi University of Science and Technology (HUST).
+I obtained my Master’s degree in Education Technology from Hanoi University of Science and Technology (HUST) in June 2026 and my Bachelor’s degree in Engineering Education, specializing in Information Technology, from Hanoi University of Science and Technology (HUST).
 
 🔭 My research interests include Computer Vision, Multimodal Deep Learning, Human Behavior Analysis, Student Engagement Recognition.
 
