@@ -1,18 +1,15 @@
-# Hi there, I'm Hieu Vuong
-I am a Full Stack Software Engineer with many years experience in designing and developing scalable web applications, backend systems, and machine learning application. My currently working as a Software Engineer while conducting independent research in Computer Vision, Multimodal AI, Human Behavior Analysis, and Computational Biology, aiming to develop intelligent systems with real-world impact.
+# Hi there 👋
 
-## Professional Experience
-- Full Stack Software Development
-- System Architecture & API Design
-- Database Design & Optimization
-- AI System Development
-- Cloud Deployment & DevOps
+I’m Hieu, a Senior Software Engineer | Computer Vision Researcher at the Center of Digital Transformation, Hanoi University of Science and Technology (HUST).
 
-## Research & Development
+I obtained my Master’s degree in Education Technology from Hanoi University of Science and Technology (HUST) in June 2026 and my Bachelor’s degree in Engineering Education, specializing in Computer Science, from Hanoi University of Science and Technology (HUST).
 
-- Conducted independent research in Computer Vision, Multimodal AI, and Human Behavior Analysis.
-- Designed end-to-end AI pipelines from data collection, annotation, preprocessing, and feature extraction to model development and evaluation.
-- Developed custom deep learning architectures and multimodal fusion models using PyTorch.
-- Implemented object detection, multi-object tracking, pose estimation, facial analysis, and behavior recognition systems.
-- Performed model optimization, hyperparameter tuning, and experimental validation.
-- Published research in Computer Vision and Artificial Intelligence.
+🔭 My research interests include Computer Vision, Multimodal Deep Learning, Human Behavior Analysis, Student Engagement Recognition, and Temporal Modeling.
+
+💻 Senior Software Engineer with experience in developing and managing large-scale software systems.
+
+🚀 I am a Co-founder of an online ticketing platform (https://tickmi.com/).
+
+👯 Feel free to reach out if you are interested.
+
+🔗 My ORCID: https://orcid.org/0009-0000-8153-5733
