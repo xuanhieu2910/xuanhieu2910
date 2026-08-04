@@ -3,8 +3,6 @@ I am a Full Stack Software Engineer with many years experience in designing and 
 
 ## Professional Experience
 - Full Stack Software Development
-- Backend Development
-- Frontend Development
 - System Architecture & API Design
 - Database Design & Optimization
 - AI System Development
