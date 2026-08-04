@@ -1,5 +1,5 @@
 # Hi there, I'm Hieu Vuong
-I am a Full Stack Software Engineer with many years experience in designing and developing scalable web applications, backend systems, and AI-powered solutions. My currently working as a Software Engineer while conducting independent research in Computer Vision, Multimodal AI, Human Behavior Analysis, and Computational Biology, aiming to develop intelligent systems with real-world impact.
+I am a Full Stack Software Engineer with many years experience in designing and developing scalable web applications, backend systems, and machine learning application. My currently working as a Software Engineer while conducting independent research in Computer Vision, Multimodal AI, Human Behavior Analysis, and Computational Biology, aiming to develop intelligent systems with real-world impact.
 
 ## Professional Experience
 - Full Stack Software Development
